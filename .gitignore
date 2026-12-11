@@ -1,0 +1,19 @@
+# Ignore Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Ignore vendor directory
+vendor/
+
+# Ignore Go module files
+go.mod
+go.sum
+
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
