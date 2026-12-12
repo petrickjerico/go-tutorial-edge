@@ -9,14 +9,11 @@ func demo1() {
 	var months = [...]string{"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"}
 
 	fmt.Println(days)
-	fmt.Println(months)
-
 	fmt.Println("Number of days in a week:", len(days))
 	fmt.Println("Number of months in a year:", len(months))
 
 	fmt.Println("If today is", days[5], "then 16 days from now is", days[(5+16)%len(days)])
 	fmt.Println("If today is", months[8], "then 21 months from now is", months[(8+21)%len(months)])
-	fmt.Println("Demo1 function executed")
 	fmt.Println("Weekdays:", days[1:6])
 }
 
@@ -27,7 +24,7 @@ func demo2() {
 		"address": "123 Main St",
 	}
 	fmt.Println("Employee Details:", employeeDetail)
-	fmt.Println("Let me introduce you to", employeeDetail["name"], "who is", employeeDetail["age"], "years old and lives at", employeeDetail["address"])
+	fmt.Println("Let me introduce you to", employeeDetail["name"], "who is", employeeDetail["age"], "years old.")
 }
 
 func demo3() {
@@ -70,15 +67,17 @@ func demo4() {
 			{title: "Task 2", length: 3},
 		},
 	}
-	fmt.Println("For the date", todayWork.date, ", John has ", len(todayWork.tasks), "tasks to complete.")
+	fmt.Println("For the date", todayWork.date, "John has", len(todayWork.tasks), "tasks to complete.")
 	for i, task := range todayWork.tasks {
 		fmt.Printf("Task %d: %s, Length: %d hours\n", i+1, task.title, task.length)
 	}
 }
 
 func main() {
-	fmt.Println("Hello World")
-	demo1()
-	demo2()
-	demo3()
+	funcs := []func(){demo1, demo2, demo3, demo4}
+	for _, f := range funcs {
+		fmt.Println()
+		f()
+		fmt.Println()
+	}
 }
