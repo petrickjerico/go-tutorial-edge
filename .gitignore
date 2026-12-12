@@ -17,3 +17,7 @@ go.sum
 # Ignore IDE/editor specific files
 .vscode/
 .idea/
+
+# Ignore TLS certificate and key files
+server.crt
+server.key
