@@ -25,6 +25,7 @@
   ```
 
 - Consider coming up with multiple test cases and running tests with a for-loop
+  - Commonly called Table-Driven testing
 
 # Subtests, Parallel tests & Fuzz tests
 
