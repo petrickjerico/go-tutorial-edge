@@ -1,12 +1,13 @@
 package main_test
 
 import (
-	. "intermediate-02"
 	"io"
 	"net/http"
 	"net/http/httptest"
 	"os"
 	"testing"
+
+	. "intermediate-02"
 )
 
 type AddResult struct {
